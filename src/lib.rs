@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Evolution configuration
 #[derive(Debug, Clone)]
 pub struct EvolutionConfig {
@@ -17,8 +23,8 @@ pub struct EvolutionConfig {
 impl Default for EvolutionConfig {
     fn default() -> Self {
         Self {
-            config_path: PathBuf::from("~/.config/evolution"),
-            mail_path: PathBuf::from("~/.local/share/evolution/mail"),
+            config_path: home_dir().join(".config/evolution"),
+            mail_path: home_dir().join(".local/share/evolution/mail"),
         }
     }
 }
@@ -49,6 +55,6 @@ mod tests {
     #[test]
     fn test_evolution_config_default() {
         let config = EvolutionConfig::new();
-        assert_eq!(config.config_path, PathBuf::from("~/.config/evolution"));
+        assert_eq!(config.config_path, home_dir().join(".config/evolution"));
     }
 }
