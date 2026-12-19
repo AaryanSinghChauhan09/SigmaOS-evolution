@@ -1,6 +1,6 @@
 ---
 name: sigmaos-evolution-maintenance
-description: Maintain SigmaOS-evolution (component): Evolution email client integration for SigmaOS
+description: "Maintain SigmaOS-evolution (component): Evolution email client integration for SigmaOS"
 ---
 
 # SigmaOS-evolution Maintenance & Parity Skill
