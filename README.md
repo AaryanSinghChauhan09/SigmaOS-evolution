@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Email** repositories:
 
-- [SigmaOS-thunderbird](../SigmaOS-thunderbird/README.md) — Thunderbird integration
-- [SigmaOS-mailspring](../SigmaOS-mailspring/README.md) — Mailspring integration
+- [SigmaOS-thunderbird](https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird) — Thunderbird integration
+- [SigmaOS-mailspring](https://github.com/AaryanSinghChauhan09/SigmaOS-mailspring) — Mailspring integration
