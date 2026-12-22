@@ -6,7 +6,7 @@ Evolution email client integration for SigmaOS
 
 SigmaOS-evolution is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-evolution`
 
 **Depends on:** (none)
 
