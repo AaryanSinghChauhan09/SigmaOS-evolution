@@ -1,29 +1,34 @@
 # SigmaOS-evolution
 
-SigmaOS Evolution email client integration component.
+> Evolution email client integration for SigmaOS
 
-## Features
+Integration layer for the Evolution mail/calendar client: account
+management, compose helpers, launch/status, and version reporting.
 
-- Evolution configuration management
-- Account settings
-- Mail path management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-evolution`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-evolution <launch|status|version|accounts|compose>
+sigmaos-evolution --help
+```
 
 ## See Also
 
-Related SigmaOS **Email** repositories:
-
-- [SigmaOS-thunderbird](https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird) — Thunderbird integration
-- [SigmaOS-mailspring](https://github.com/AaryanSinghChauhan09/SigmaOS-mailspring) — Mailspring integration
+- [SigmaOS-messaging](https://github.com/AaryanSinghChauhan09/SigmaOS-messaging)
+- [SigmaOS-mail](https://github.com/AaryanSinghChauhan09/SigmaOS-mail)
