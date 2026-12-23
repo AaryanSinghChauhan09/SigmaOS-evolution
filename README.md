@@ -30,5 +30,5 @@ sigmaos-evolution --help
 
 ## See Also
 
-- [SigmaOS-messaging](https://github.com/AaryanSinghChauhan09/SigmaOS-messaging)
-- [SigmaOS-mail](https://github.com/AaryanSinghChauhan09/SigmaOS-mail)
+- [SigmaOS-element](https://github.com/AaryanSinghChauhan09/SigmaOS-element)
+- [SigmaOS-mail-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mail-manager)
